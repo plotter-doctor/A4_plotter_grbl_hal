@@ -6,7 +6,7 @@ sash = 340
 windowstate = normal
 
 [Connection]
-port = /dev/ttyUSB1
+port = /dev/ttyUSB0
 errorreport = True
 
 [Control]
@@ -58,14 +58,12 @@ acceleration_z = 50.0
 feedmax_x = 1000.0
 feedmax_y = 1000.0
 feedmax_z = 200.0
-travel_x = 1500.0
-travel_y = 1500.0
+travel_x = 216
+travel_y = 300
 travel_z = 100.0
 spindlemax = 800
-header = G90
-	F1500
-	M3 S0
-footer = M5
+header = M3	S400 F1500
+footer = G4 P0.1 M5
 
 [Font]
 tkdefaultfont = sans-serif,10,normal
@@ -200,7 +198,7 @@ grbl_26 = 250
 grbl_27 = 1.0
 grbl_30 = 1000.0
 grbl_31 = 0.0
-grbl_32 = 0
+grbl_32 = 1
 grbl_100 = 250.0
 grbl_101 = 250.0
 grbl_102 = 100.0
@@ -211,7 +209,7 @@ grbl_120 = 2000.0
 grbl_121 = 2000.0
 grbl_122 = 10.0
 grbl_130 = 216.0
-grbl_131 = 2000.0
+grbl_131 = 300.0
 grbl_132 = 10.0
 grbl_140 = 200.0
 grbl_141 = 200.0
